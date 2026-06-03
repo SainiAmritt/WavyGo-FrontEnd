@@ -8,6 +8,8 @@ import LoginPage from './pages/LoginPage'
 import SignupPage from './pages/SignupPage'
 import TermsPage from './pages/TermsPage'
 import DashboardPage from './pages/DashboardPage'
+import VehicleDetailsPage from './pages/VehicleDetailsPage'
+import BookingPage from './pages/BookingPage'
 
 const pageVariants = {
   initial: {
@@ -69,6 +71,22 @@ function App() {
             element={
               <PageWrapper>
                 <VehiclesPage />
+              </PageWrapper>
+            }
+          />
+          <Route
+            path="/vehicles/:id"
+            element={
+              <PageWrapper>
+                <VehicleDetailsPage />
+              </PageWrapper>
+            }
+          />
+          <Route
+            path="/booking/:id"
+            element={
+              <PageWrapper>
+                <BookingPage />
               </PageWrapper>
             }
           />

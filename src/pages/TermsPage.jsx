@@ -7,97 +7,131 @@ import './TermsPage.css'
 
 const sections = [
   {
-    id: 'usage-policy',
-    title: 'Usage Policy',
+    id: 'introduction',
+    title: '1. Introduction',
     content: [
       {
-        text: 'WavyGo services are available to individuals who are at least 18 years of age and possess a valid government-issued identification document (Aadhaar, PAN, Driving License, or Passport). All riders must hold a valid driving license appropriate for the class of vehicle being rented.',
+        text: 'Welcome to WavyGo. These Terms & Conditions govern your access to and use of the WavyGo website, mobile application, and related services. By accessing or using the platform, you agree to comply with and be bound by these Terms. If you do not agree, you must not use our services.',
       },
       {
-        text: 'Riders are responsible for the proper care and handling of rented vehicles during the entire rental period. This includes maintaining adequate fuel or charge levels, following all traffic laws, and returning the vehicle in the same condition as received, accounting for normal wear and tear.',
-      },
-      {
-        callout: true,
-        text: 'Prohibited uses include: racing, off-road driving (unless specified), sub-renting to third parties, riding under the influence of alcohol or drugs, and transporting hazardous materials.',
-      },
-      {
-        text: 'Violation of usage policies may result in immediate termination of the rental agreement, forfeiture of the security deposit, and permanent suspension from the WavyGo platform. WavyGo reserves the right to track vehicle location during the rental period for safety and recovery purposes.',
+        text: 'WavyGo acts as an aggregator connecting independent vehicle rental vendors with verified riders. We reserve the right to amend, update, or revise these Terms at any time without prior individual notice. Continued use of the platform constitutes agreement to the updated Terms.',
       },
     ],
   },
   {
-    id: 'booking-cancellation',
-    title: 'Booking & Cancellation',
+    id: 'eligibility',
+    title: '2. Eligibility',
     content: [
       {
-        text: 'Bookings can be made through the WavyGo website or mobile application. A confirmed booking is a binding agreement between the rider and the vehicle vendor, facilitated by WavyGo. Upon confirmation, riders receive a digital booking receipt with all relevant details including pickup location, time, and vehicle specifications.',
+        text: 'To rent a vehicle through WavyGo, you must be at least 18 years of age and hold a valid, active driving license appropriate for the category of vehicle booked. International riders must possess a valid International Driving Permit (IDP) along with their national license.',
       },
       {
         callout: true,
-        text: 'Free cancellation is available up to 24 hours before the scheduled pickup time. Cancellations made 12-24 hours prior receive a 50% refund. No refund is issued for cancellations within 6 hours of pickup.',
-      },
-      {
-        text: 'In the event of a no-show (rider fails to pick up the vehicle within 1 hour of the scheduled time without prior communication), the booking is automatically cancelled and no refund is provided. WavyGo reserves the right to modify cancellation policies during peak seasons or special events with prior notice.',
-      },
-      {
-        text: 'Extensions to active bookings can be requested through the app, subject to vehicle availability. Extended bookings are charged at the standard daily rate. Early returns are not eligible for partial refunds unless otherwise stated in the specific booking terms.',
+        text: 'All users must complete mandatory KYC (Know Your Customer) verification by uploading a government-issued photo ID (such as Aadhaar, PAN, or Passport) and their driving license before initiating any booking request.',
       },
     ],
   },
   {
-    id: 'payments',
-    title: 'Payments',
+    id: 'vehicle-usage-rules',
+    title: '3. Vehicle Usage Rules',
     content: [
       {
-        text: 'WavyGo accepts multiple payment methods including UPI (Google Pay, PhonePe, Paytm), credit and debit cards (Visa, Mastercard, RuPay), net banking, and select digital wallets. All transactions are processed through PCI DSS-compliant payment gateways to ensure maximum security.',
+        text: 'Rented vehicles must be operated in strict compliance with all local laws and WavyGo policies. You are responsible for the proper care, safe handling, and clean condition of the vehicle throughout the duration of your rental agreement.',
       },
       {
         callout: true,
-        text: 'A refundable security deposit of ₹500–₹2,000 (depending on vehicle category) is required at the time of booking. This deposit is refunded within 5–7 business days after successful vehicle return, subject to damage inspection.',
+        text: 'Prohibited actions include: operating the vehicle under the influence of alcohol or drugs, street racing, off-road driving, carrying hazardous materials, and sub-leasing or transferring the vehicle to any unverified third-party riders.',
       },
       {
-        text: 'Rental charges are calculated on a per-day basis. Pricing displayed on the platform includes all standard charges. Additional charges may apply for exceeding the daily kilometer limit (if applicable), late returns, fuel shortfall, or traffic violations incurred during the rental period.',
-      },
-      {
-        text: 'WavyGo does not store any payment card details on its servers. All payment data is handled directly by our certified payment partners. In case of any payment disputes, riders must raise a ticket within 48 hours of the transaction through the support section.',
+        text: 'Riders must respect local speed limits and operate within set regional geo-fences. Violations of usage boundaries or reckless driving habits will result in an immediate penalty and potential account suspension.',
       },
     ],
   },
   {
-    id: 'liability-insurance',
-    title: 'Liability & Insurance',
+    id: 'booking-policy',
+    title: '4. Booking Policy',
     content: [
       {
-        text: 'All vehicles listed on WavyGo come with basic third-party insurance coverage as mandated by Indian law. This coverage protects against claims from third parties for bodily injury or property damage caused during the rental period.',
+        text: 'Bookings are confirmed only upon receipt of full reservation payment and successful validation of driver credentials. All bookings are non-transferable and correspond to a specific chosen vehicle category.',
       },
       {
-        callout: true,
-        text: 'Riders are personally liable for any damage to the rented vehicle beyond normal wear and tear. This includes scratches, dents, mechanical damage due to misuse, and any accessories or parts that are damaged or missing upon return.',
-      },
-      {
-        text: 'In the event of an accident, riders must immediately: (1) Ensure safety of all parties involved, (2) Contact emergency services if needed, (3) Report the incident to WavyGo through the app or helpline within 30 minutes, (4) File a police report if required. Failure to report accidents promptly may void insurance coverage.',
-      },
-      {
-        text: 'WavyGo offers optional comprehensive insurance add-ons at the time of booking, which can reduce rider liability for accidental damages. We strongly recommend all riders opt for comprehensive coverage, especially for long-duration rentals and motorcycles.',
+        text: 'Active rental extensions must be requested through the mobile app at least 3 hours prior to the scheduled return time. Extensions are subject to vehicle availability and will be charged at standard daily rates.',
       },
     ],
   },
   {
-    id: 'privacy',
-    title: 'Privacy',
+    id: 'cancellation-policy',
+    title: '5. Cancellation Policy',
     content: [
       {
-        text: 'WavyGo collects personal information including name, email address, phone number, government ID details, and driving license information for the purpose of identity verification, booking management, and safety compliance. We may also collect location data during active rentals for vehicle tracking and safety.',
-      },
-      {
-        text: 'Your personal information is used to: provide and improve our services, process transactions, communicate booking details and updates, provide customer support, ensure platform safety and prevent fraud, and comply with legal obligations.',
+        text: 'WavyGo operates a transparent tier-based cancellation refund structure to protect both riders and vehicle vendors. Cancellations must be initiated directly through your user dashboard inside the app.',
       },
       {
         callout: true,
-        text: 'WavyGo does not sell personal data to third parties. Information may be shared with: vehicle vendors (limited to booking fulfillment), payment processors, insurance partners, and law enforcement (when legally required).',
+        text: 'Cancellations made 24 hours or more before the pickup time receive a full 100% refund. Cancellations between 12 to 24 hours prior are eligible for a 50% refund. No refunds are issued for cancellations requested less than 6 hours prior to pickup or in case of a no-show.',
+      },
+    ],
+  },
+  {
+    id: 'payment-policy',
+    title: '6. Payment Policy',
+    content: [
+      {
+        text: 'All payments are processed securely through our PCI DSS-compliant partner gateways using UPI, credit/debit cards, or net banking. WavyGo does not store sensitive card PINs or CVVs on our servers.',
       },
       {
-        text: 'We retain personal data for a period of 3 years from your last activity on the platform, or as required by applicable law. Riders can request data deletion by contacting support@wavygo.in. Upon account deletion, we will remove personal data within 30 days, except where retention is required for legal or regulatory compliance.',
+        callout: true,
+        text: 'A fully refundable security deposit of ₹500 to ₹2,000 (varying by vehicle class) is collected at the time of booking. The deposit is refunded back to the source account within 5 to 7 business days following a successful damage inspection upon vehicle return.',
+      },
+    ],
+  },
+  {
+    id: 'user-responsibilities',
+    title: '7. User Responsibilities',
+    content: [
+      {
+        text: 'It is mandatory for both the primary rider and pillion passenger to wear a certified safety helmet at all times when operating the vehicle. Users are solely responsible for paying any traffic violations, parking fines, or toll fees incurred during the active rental period.',
+      },
+      {
+        text: 'Riders must perform a physical inspection of the vehicle prior to driving away. Any pre-existing damage, scratches, or mechanical defects must be documented and reported via the WavyGo app to prevent damage disputes.',
+      },
+    ],
+  },
+  {
+    id: 'privacy-policy',
+    title: '8. Privacy Policy',
+    content: [
+      {
+        text: 'We value your privacy. WavyGo collects personal information including registration profiles, identity records, payment hashes, and ride histories to facilitate safe rental services.',
+      },
+      {
+        callout: true,
+        text: 'For the safety and recovery of assets, all WavyGo vehicles are equipped with real-time GPS tracking systems. GPS location data is collected actively during the rental period to monitor vehicle safety and enforce regional geo-fence limits.',
+      },
+    ],
+  },
+  {
+    id: 'liability-disclaimer',
+    title: '9. Liability Disclaimer',
+    content: [
+      {
+        text: 'WavyGo functions as a facilitator platform. We are not liable for direct vehicle breakdowns, vendor defaults, personal injury, property damage, or loss of life resulting from accidents, road hazards, or rider negligence.',
+      },
+      {
+        text: 'In the event of an accident or collision, the rider must first ensure personal safety, contact local emergency services if needed, and immediately file an incident report with WavyGo customer support within 30 minutes of the event.',
+      },
+    ],
+  },
+  {
+    id: 'contact-information',
+    title: '10. Contact Information',
+    content: [
+      {
+        text: 'If you have any questions, clarifications, or disputes regarding these Terms & Conditions or platform operations, please reach out to our legal and customer compliance team.',
+      },
+      {
+        callout: true,
+        text: 'Compliance Email: support@wavygo.in | Emergency Helpline: +91 99999 99999 | Corporate Office Address: WavyGo Technologies Pvt. Ltd., Tech Park, Bangalore, KA, India.',
       },
     ],
   },
@@ -106,8 +140,10 @@ const sections = [
 export default function TermsPage() {
   const [activeSection, setActiveSection] = useState(sections[0].id)
   const [expandedMobile, setExpandedMobile] = useState(sections[0].id)
+  const [readProgress, setReadProgress] = useState(0)
   const sectionRefs = useRef({})
 
+  // Intersection Observer for sticky sidebar highlights on desktop
   useEffect(() => {
     const observers = []
     sections.forEach((section) => {
@@ -119,12 +155,25 @@ export default function TermsPage() {
             setActiveSection(section.id)
           }
         },
-        { rootMargin: '-30% 0px -60% 0px' }
+        { rootMargin: '-25% 0px -55% 0px' }
       )
       observer.observe(el)
       observers.push(observer)
     })
     return () => observers.forEach((o) => o.disconnect())
+  }, [])
+
+  // Reading progress tracking
+  useEffect(() => {
+    const handleScroll = () => {
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight
+      if (totalHeight > 0) {
+        const progress = (window.pageYOffset / totalHeight) * 100
+        setReadProgress(progress)
+      }
+    }
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   const scrollToSection = (id) => {
@@ -140,6 +189,11 @@ export default function TermsPage() {
 
   return (
     <div className="terms">
+      {/* ── Reading Progress Bar ── */}
+      <div className="terms-progress-container">
+        <div className="terms-progress-bar" style={{ width: `${readProgress}%` }} />
+      </div>
+
       <div className="container terms-layout">
         {/* Sidebar — Desktop */}
         <aside className="terms-sidebar">
@@ -182,7 +236,7 @@ export default function TermsPage() {
             terms.
           </p>
 
-          {/* Desktop — all sections visible */}
+          {/* Desktop Layout — all sections visible */}
           <div className="terms-sections-desktop">
             {sections.map((section, sIdx) => (
               <ScrollReveal key={section.id}>
@@ -211,7 +265,7 @@ export default function TermsPage() {
             ))}
           </div>
 
-          {/* Mobile — accordion */}
+          {/* Mobile Experience — Accordion Layout */}
           <div className="terms-sections-mobile">
             {sections.map((section, sIdx) => (
               <div

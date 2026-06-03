@@ -9,6 +9,7 @@ import {
   Sparkles,
   Navigation,
   ArrowRight,
+  Calendar,
 } from 'lucide-react'
 import CountUp from '../components/CountUp'
 import { getUserProfile, getUserStats, getUserBookings } from '../services/userService'
@@ -130,7 +131,43 @@ export default function DashboardPage() {
             <span className="dashboard-bookings-viewall">View all →</span>
           </div>
 
-          {(!bookings || bookings.length === 0) && (
+          {bookings && bookings.length > 0 ? (
+            <div className="dashboard-bookings-grid">
+              {bookings.map((booking) => (
+                <div key={booking.id} className="dashboard-booking-card">
+                  {booking.vehicleImage ? (
+                    <img
+                      src={booking.vehicleImage}
+                      alt={booking.vehicleName}
+                      className="dashboard-booking-img"
+                    />
+                  ) : (
+                    <div className="dashboard-booking-img" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <Bike size={32} />
+                    </div>
+                  )}
+                  <div className="dashboard-booking-details">
+                    <h3>{booking.vehicleName}</h3>
+                    <div className="dashboard-booking-meta">
+                      <span className="dashboard-booking-date">
+                        <Calendar size={14} style={{ marginRight: 4, display: 'inline', verticalAlign: 'middle' }} />
+                        {booking.startDate} to {booking.endDate}
+                      </span>
+                      <span className="dashboard-booking-duration">
+                        ({booking.duration} days)
+                      </span>
+                    </div>
+                    <div className="dashboard-booking-price-row">
+                      <span className="dashboard-booking-total-price">
+                        Total Paid: <strong>₹{booking.totalPrice}</strong>
+                      </span>
+                      <span className="badge badge-mint">{booking.status}</span>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
             <div className="dashboard-empty">
               <svg
                 className="dashboard-empty-illustration"

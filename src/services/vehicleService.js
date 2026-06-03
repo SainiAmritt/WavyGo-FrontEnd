@@ -14,10 +14,11 @@ export const getVehicles = async () => {
 }
 
 export const getVehicleById = async (id) => {
+  // TODO: Connect to GET /api/vehicles/:id
   if (!USE_MOCK_DATA) {
     return (await apiClient.get(`/vehicles/${id}`)).data
   }
-  return vehicles.find((v) => v.id === id)
+  return vehicles.find((v) => v.id === Number(id))
 }
 
 export const getVehiclesByTag = async (tag) => {

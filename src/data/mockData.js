@@ -15,6 +15,7 @@ export const vehicles = [
     reviews: 128,
     tag: "For Commute",
     available: true,
+    image: "/images/activa-6g.webp",
   },
   {
     id: 2,
@@ -25,6 +26,7 @@ export const vehicles = [
     reviews: 214,
     tag: "Electric Vehicles",
     available: true,
+    image: "/images/ather-450x.webp",
   },
   {
     id: 3,
@@ -35,6 +37,7 @@ export const vehicles = [
     reviews: 189,
     tag: "Electric Vehicles",
     available: false,
+    image: "/images/ola-s1-pro.webp",
   },
   {
     id: 4,
@@ -45,6 +48,7 @@ export const vehicles = [
     reviews: 95,
     tag: "Weekend Getaway",
     available: true,
+    image: "/images/tvs-jupiter.webp",
   },
   {
     id: 5,
@@ -55,6 +59,7 @@ export const vehicles = [
     reviews: 302,
     tag: "Weekend Getaway",
     available: true,
+    image: "/images/royal-enfield-classic-350.webp",
   },
   {
     id: 6,
@@ -65,6 +70,7 @@ export const vehicles = [
     reviews: 143,
     tag: "Electric Vehicles",
     available: true,
+    image: "/images/bajaj-chetak-ev.webp",
   },
 ]
 
